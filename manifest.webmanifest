@@ -1,0 +1,16 @@
+{
+ "name": "Les Theroudus",
+ "short_name": "Theroudus",
+ "lang": "fr",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f2f2f7",
+ "theme_color": "#c8102e",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
